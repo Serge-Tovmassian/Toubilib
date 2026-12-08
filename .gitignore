@@ -7,3 +7,17 @@ __MACOSX/
 TD1.*
 Cours_TD1.*
 projet.md
+/0.introduction.md
+/1.orm-modèles.md
+/3_nosql.mongo.v2.md
+/4_cms-headless-rest-api.v2.md
+/5.graphql.v2.md
+/cours-doctrine.md
+/TD1-doctrine.md
+/TD2-mongo.md
+/TD3-directus.md
+/TD4-graphql.md
+/toubilib-TD1/
+/toubilib-TD2/
+/toubilib-TD3/
+/toubilib-TD4/
