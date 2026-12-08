@@ -1,0 +1,12 @@
+[
+  {"numero":1,"categorie":"Pizzas","libelle":"Margherita","description":"Tomate, mozzarella et basilic","image":"margherita.jpg","tarifs":[{"taille":"normale","prix":7.5},{"taille":"grande","prix":9.5}]},
+  {"numero":2,"categorie":"Pizzas","libelle":"Reine","description":"Tomate, mozzarella, jambon et champignons","image":"reine.jpg","tarifs":[{"taille":"normale","prix":8.5},{"taille":"grande","prix":10.5}]},
+  {"numero":3,"categorie":"Pizzas","libelle":"Quatre fromages","description":"Mozzarella, chèvre, bleu et emmental","image":"quatre-fromages.jpg","tarifs":[{"taille":"normale","prix":9},{"taille":"grande","prix":11}]},
+  {"numero":4,"categorie":"Pizzas","libelle":"Végétarienne","description":"Légumes grillés et mozzarella","image":"vegetarienne.jpg","tarifs":[{"taille":"normale","prix":8},{"taille":"grande","prix":10}]},
+  {"numero":5,"categorie":"Pizzas","libelle":"Calzone","description":"Pizza repliée, jambon et mozzarella","image":"calzone.jpg","tarifs":[{"taille":"normale","prix":9},{"taille":"grande","prix":11.5}]},
+  {"numero":6,"categorie":"Pizzas","libelle":"Marinara","description":"Tomate, ail, origan et huile d’olive","image":"marinara.jpg","tarifs":[{"taille":"normale","prix":7},{"taille":"grande","prix":7.5}]},
+  {"numero":7,"categorie":"Boissons","libelle":"Cola","description":"Boisson gazeuse 33 cl","image":"cola.jpg","tarifs":[{"taille":"normale","prix":2.5},{"taille":"grande","prix":4}]},
+  {"numero":8,"categorie":"Desserts","libelle":"Tiramisu","description":"Dessert italien au café","image":"tiramisu.jpg","tarifs":[{"taille":"normale","prix":4.5}]},
+  {"numero":9,"categorie":"Desserts","libelle":"Panna cotta","description":"Crème cuite à la vanille","image":"panna-cotta.jpg","tarifs":[{"taille":"normale","prix":4}]},
+  {"numero":10,"categorie":"Pizzas","libelle":"Napolitaine","description":"Tomate, anchois, câpres et olives","image":"napolitaine.jpg","tarifs":[{"taille":"normale","prix":8},{"taille":"grande","prix":10}]}
+]

@@ -1,0 +1,29 @@
+services:
+  mongo:
+    image: mongo:8
+    ports:
+      - "27018:27017"
+    volumes:
+      - mongo-data:/data/db
+      - ./mongo/init:/docker-entrypoint-initdb.d:ro
+      - ./data:/seed:ro
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  php:
+    build: ./app
+    working_dir: /var/php
+    volumes:
+      - ./app:/var/php
+    environment:
+      MONGODB_URI: mongodb://mongo:27017
+    ports:
+      - "8082:8080"
+    depends_on:
+      mongo:
+        condition: service_healthy
+    command: php -S 0.0.0.0:8080 -t public
+volumes:
+  mongo-data:

@@ -1,0 +1,9 @@
+{
+  "name": "but3/toubilib-td2-mongodb",
+  "description": "Exercices PHP du TD MongoDB",
+  "type": "project",
+  "require": {
+    "php": ">=8.3",
+    "mongodb/mongodb": "^1.20 || ^2.0"
+  }
+}
