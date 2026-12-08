@@ -1,0 +1,3 @@
+### Structure, praticiens et spécialités
+GET http://localhost:8055/items/structure?limit=1&fields=nom,ville,praticiens.nom,praticiens.prenom,praticiens.specialite_id.libelle
+Accept: application/json

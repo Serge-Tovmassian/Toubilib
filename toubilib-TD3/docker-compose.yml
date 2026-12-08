@@ -1,0 +1,15 @@
+services:
+  directus:
+    image: directus/directus:11
+    ports:
+      - "8055:8055"
+    environment:
+      SECRET: change-this-local-secret-before-use
+      ADMIN_EMAIL: admin@example.com
+      ADMIN_PASSWORD: directus-local
+      DB_CLIENT: sqlite3
+      DB_FILENAME: /directus/database/data.db
+      WEBSOCKETS_ENABLED: "true"
+    volumes:
+      - ./database:/directus/database
+      - ./uploads:/directus/uploads

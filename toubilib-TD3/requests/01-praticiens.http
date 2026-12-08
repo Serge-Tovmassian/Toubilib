@@ -1,0 +1,3 @@
+### Liste des praticiens
+GET http://localhost:8055/items/praticien?fields=id,nom,prenom,ville,email,telephone
+Accept: application/json

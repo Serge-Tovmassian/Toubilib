@@ -1,0 +1,3 @@
+### Structures dont la ville contient « sur », avec praticiens et spécialités
+GET http://localhost:8055/items/structure?filter[ville][_contains]=sur&fields=nom,ville,praticiens.nom,praticiens.prenom,praticiens.specialite_id.libelle
+Accept: application/json

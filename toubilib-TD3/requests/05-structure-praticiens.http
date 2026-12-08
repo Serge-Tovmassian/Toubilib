@@ -1,0 +1,3 @@
+### Une structure et les praticiens rattachés
+GET http://localhost:8055/items/structure?limit=1&fields=nom,ville,praticiens.nom,praticiens.prenom
+Accept: application/json

@@ -1,0 +1,3 @@
+### Un praticien avec le libellé de sa spécialité
+GET http://localhost:8055/items/praticien?limit=1&fields=id,nom,prenom,specialite_id.libelle
+Accept: application/json
