@@ -1,0 +1,25 @@
+services:
+  database:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: toubilib_td1
+      POSTGRES_USER: toubilib
+      POSTGRES_PASSWORD: toubilib
+    ports:
+      - "5544:5432"
+    volumes:
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/1-schema.sql:ro
+      - ./sql/data.sql:/docker-entrypoint-initdb.d/2-data.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U toubilib -d toubilib_td1"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  php:
+    build: .
+    working_dir: /app
+    environment:
+      DATABASE_URL: "postgresql://toubilib:toubilib@database:5432/toubilib_td1?serverVersion=16&charset=utf8"
+    depends_on:
+      database:
+        condition: service_healthy

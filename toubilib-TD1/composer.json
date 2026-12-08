@@ -1,0 +1,16 @@
+{
+  "name": "but3/toubilib-td1-doctrine",
+  "description": "Solution autonome du TD1 Doctrine Toubilib",
+  "license": "proprietary",
+  "type": "project",
+  "require": {
+    "php": ">=8.5",
+    "doctrine/orm": "^3.3",
+    "symfony/cache": "^7.2",
+    "ramsey/uuid": "^4.7"
+  },
+  "autoload": {
+    "psr-4": { "Toubilib\\": "src/" }
+  },
+  "config": { "allow-plugins": {} }
+}
